@@ -1,0 +1,173 @@
+/*  */
+body {
+  font-family: 'Permanent Marked', cursive;
+  background: #f5f5f5;
+  text-align: center;
+  background-color: #fff;
+}
+h1 {
+    font-family: 'Rock Salt', cursive;
+    font-size: 2rem;
+    color: #ffffff; /* color cyan brillante */
+    text-transform: uppercase;
+    text-shadow: 
+        0 0 5px#2600ff,
+        0 0 10px #2600ff,
+        0 0 20px #2600ff,
+        0 0 40px #2600ff,
+        0 0 80px #2600ff;
+    animation: flicker 1.5s infinite alternate;
+}
+
+@keyframes flicker {
+    0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+        opacity: 1;
+        text-shadow: 
+            0 0 5px #2600ff,
+            0 0 10px #2600ff,
+            0 0 20px #00ffff,
+            0 0 40px #00ffff,
+            0 0 80px #00ffff;
+    }
+    20%, 22%, 24%, 55% {
+        opacity: 0.8;
+        text-shadow: 
+            0 0 2px #00ffff,
+            0 0 4px #00ffff,
+            0 0 8px #00ffff,
+            0 0 16px #00ffff,
+            0 0 32px #00ffff;
+    }
+}
+
+
+
+/* tabla periodica */
+.tabla-periodica {
+  display: grid;
+  grid-template-columns: repeat(18, 80px); /* 18 columnas */
+  gap: 2px;
+  justify-content: center;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+/* celdas*/
+.celda {
+  width: 80px;
+  height: 100px; /* más alto para símbolo + nombre */
+  border: 1px solid #333;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  background: white;
+}
+
+/* numero */
+.celda .numero {
+  font-size: 12px;
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  color: #444;
+}
+
+/* Símbolo */
+.celda .simbolo {
+  font-size: 40px;
+  line-height: 1;
+  margin-top: 10px;
+}
+
+/* Nombre*/
+.celda .nombre {
+  font-size: 14px;
+  line-height: 1;
+  margin-top: 2px;
+  text-align: center;
+}
+
+/*  */
+.espacio {
+  width: 80px;
+  height: 100px;
+}
+
+/* tabla secundaria */
+
+
+.tabla-periodica-2 {
+  display: grid;
+  grid-template-columns: repeat(14, 80px);
+  gap: 2px;
+  justify-content: center;
+  margin: 0 auto;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  
+}
+.tabla-periodica-2 >div{
+  display: flex;
+  
+  
+
+}
+
+/* iones */
+.iones {
+  display: grid;
+  grid-template-columns: repeat(7 , 80px);
+  gap: 2px;
+  justify-content: center;
+  margin: 0 auto;
+  padding: 10px;
+  display: flex;
+}
+
+.iones .numero {
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.iones .simbolo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.iones .nombre {
+    font-size: 0.7rem;
+    color: #444;
+}
+.contenedor{
+  position: absolute;
+  top: 30%;
+  left: 40%;
+  width: 450px;
+  transform: translate(-50%,-50%);
+}
+/* colores segun su elemento  */
+.no-metal { 
+  background: #05b4e9cc; }
+.metal-alcalino { 
+  background: #f5a623; }
+.alcalinoterreo {
+   background: #f8e473; }
+.metaloide { 
+  background: #9dd7f5; }
+.halogeno { 
+  background: #f1a6bf; }
+.gas-noble {
+   background: #a29bfe; }
+.transicion { 
+  background-color: #dbafaf; }
+.lantanidos { 
+  background-color: rgb(224, 206, 178); }
+.otros-metales {
+   background-color: bisque; }
+.actinidos {
+   background-color: #c2b0e4; }
