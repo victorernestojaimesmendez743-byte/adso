@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bingo con Bootstrap</title>
+  <link rel="stylesheet" href="bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-light">
+
+  <div class="container py-5 text-center">
+    <h1 class="mb-4 text-primary fw-bold"> Bingo con Bootstrap</h1>
+
+    <div class="table-responsive">
+      <table id="bingoTable" class="table table-bordered table-hover table-sm align-middle text-center bg-white shadow-sm"></table>
+    </div>
+
+    <div id="infoColumnas" class="mt-3"></div>
+
+    <button id="generarBtn" class="btn btn-success mt-4">Generar Bingo</button>
+  </div>
+
+  <script src="bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/bingo.js"></script>
+</body>
+</html>
